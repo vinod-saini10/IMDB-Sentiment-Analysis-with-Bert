@@ -1,0 +1,14 @@
+
+torch
+transformers
+datasets
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+streamlit
+accelerate
+safetensors
+#python -m src.prediction
+#python -m src.evaluation
